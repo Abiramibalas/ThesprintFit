@@ -1,0 +1,584 @@
+2025-04-01 15:00:56,142 - __main__ - INFO - Enhanced thesis matching scoring system successfully integrated
+2025-04-01 15:01:17,528 - __main__ - INFO - Starting enhanced investor thesis matching for pitch ID: 307
+2025-04-01 15:01:20,031 - __main__ - INFO - Retrieved data details:
+2025-04-01 15:01:20,033 - __main__ - INFO - - investorSettingsAgent: {'summary': "**Investor Profile: Viral**\n\n**Overview**\n\nViral is an emerging investor with 1-3 years of investment experience. His background is rooted in leading a team of talented individuals us...
+2025-04-01 15:01:20,035 - __main__ - INFO - - externalvalidationagent: {'pitch_deck_data': {'SAM': '$2.5 Billion', 'SOM': 'N/A', 'TAM': '$10 Billion', 'Industry': 'Healthcare', 'Burn Rate': 'N/A', 'Churn Rate': 'N/A', 'Funding Goal': '$2.5 million', 'Startup Name': 'Kana...
+2025-04-01 15:01:20,039 - __main__ - INFO - - finalpitchdeckagent: {'Market Pulse': {'rating': 'Moderate', 'assessment': "The market opportunity for Kana Health Inc. is significant, with a TAM of $10 billion and a SAM of $2.5 billion, indicating a substantial address...
+2025-04-01 15:01:20,042 - __main__ - INFO - - pitch_deck_data: 
+
+--- Page 1 ---
+WELLBEING REIMAGINED
+
+Al Co-pilot for mental
+health therapists
+
+Revolutionizing the clinical
+decision-making & evidence
+based patient outcomes!
+
+Kana H
+
+
+--- Page 2 ---
+Meet the team ...
+2025-04-01 15:01:20,055 - __main__ - ERROR - Enhanced thesis matching error: name 'extracted_text' is not defined
+Traceback (most recent call last):
+  File "c:\Users\Premalatha\Desktop\sprintfit-optimizer\Final_sprintfit\thesis_matching_agent.py", line 1510, in enhanced_generate_investor_thesis_matching
+    extracted_text,
+    ^^^^^^^^^^^^^^
+NameError: name 'extracted_text' is not defined
+2025-04-01 15:09:24,407 - __main__ - INFO - Successfully checked/added ThesisSettingsAgent column
+2025-04-01 15:09:55,954 - __main__ - INFO - Starting investor thesis matching for pitch ID: 307
+2025-04-01 15:09:58,162 - __main__ - INFO - Retrieved data details:
+2025-04-01 15:09:58,163 - __main__ - INFO - - investorSettingsAgent: {'summary': "**Investor Profile: Viral**\n\n**Overview**\n\nViral is an emerging investor with 1-3 years of investment experience. His background is rooted in leading a team of talented individuals us...
+2025-04-01 15:09:58,166 - __main__ - INFO - - externalvalidationagent: {'pitch_deck_data': {'SAM': '$2.5 Billion', 'SOM': 'N/A', 'TAM': '$10 Billion', 'Industry': 'Healthcare', 'Burn Rate': 'N/A', 'Churn Rate': 'N/A', 'Funding Goal': '$2.5 million', 'Startup Name': 'Kana...
+2025-04-01 15:09:58,169 - __main__ - INFO - - finalpitchdeckagent: {'Market Pulse': {'rating': 'Moderate', 'assessment': "The market opportunity for Kana Health Inc. is significant, with a TAM of $10 billion and a SAM of $2.5 billion, indicating a substantial address...
+2025-04-01 15:09:58,172 - __main__ - INFO - - pitch_deck_data: 
+
+--- Page 1 ---
+WELLBEING REIMAGINED
+
+Al Co-pilot for mental
+health therapists
+
+Revolutionizing the clinical
+decision-making & evidence
+based patient outcomes!
+
+Kana H
+
+
+--- Page 2 ---
+Meet the team ...
+2025-04-01 15:09:59,145 - LiteLLM - INFO - 
+LiteLLM completion() model= gpt-4o; provider = openai
+2025-04-01 15:10:16,568 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-01 15:10:16,646 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-04-01 15:10:16,718 - __main__ - INFO - Raw crew output:
+2025-04-01 15:10:16,718 - __main__ - INFO - ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, specifically mental health with AI-driven solutions.",
+            "Investor": "Healthtech, AI/ML, and Fintech.",
+            "Match": "Strong match as both focus on AI in healthcare, aligning with investor's interest."
+        },
+        "Geography": {
+            "Pitch": "North America (implied by US economic impact).",
+            "Investor": "Open to North America, Asia, Europe, and South America.",
+            "Match": "Geographic alignment is strong given investor's broad geographic interest."
+        },
+        "Stage": {
+            "Pitch": "Pre-seed stage.",
+            "Investor": "Focus on pre-revenue, seed, and pre-seed stages.",
+            "Match": "Perfect match as the startup is at the pre-seed stage, aligning with investor's preference."
+        },
+        "Funding Ask": {
+            "Pitch": "$2.5 million funding goal.",
+            "Investor": "Check size ranges from $100,000 to $500,000.",
+            "Match": "Mismatch as the funding ask exceeds the investor's typical check size."
+        },
+        "Check Size": {
+            "Pitch": "Expected investment size not specified.",
+            "Investor": "Check size preference is $100,000 to $500,000.",
+            "Match": "Potential mismatch unless the investor can syndicate or adjust check size."
+        },
+        "Exit Horizon": {
+            "Pitch": "Not explicitly stated.",
+            "Investor": "Exit horizon of 5 years.",
+            "Match": "Unclear alignment due to lack of explicit exit timeline in pitch."
+        },
+        "Technology": {
+            "Pitch": "AI-driven clinical decision support system.",
+            "Investor": "Interest in AI/ML technologies.",
+            "Match": "Strong technological compatibility as both focus on AI/ML."
+        },
+        "Business Model": {
+            "Pitch": "B2B model with License ARR.",
+            "Investor": "Interest in B2B technology-driven sectors.",
+            "Match": "Good alignment as the business model matches investor's sector interest."
+        },
+        "Competitors": {
+            "Pitch": "Competitors include Eleos, Upheal, Betterhelp, Lyra.",
+            "Investor": "Focus on innovative solutions in competitive markets.",
+            "Match": "Competitive positioning is challenging but aligns with investor's interest in problem-solving startups."
+        }
+    },
+    "InvestmentSummary": {
+        "SignalStrength": {
+            "Score": "Moderate",
+            "Comments": "Credibility is limited by lack of financial metrics and market penetration strategy."
+        },
+        "InnovationIndex": {
+            "Score": "High",
+            "Comments": "Strong innovation potential with AI-driven solutions in a growing market."
+        },
+        "MarketPulse": {
+            "Score": "Moderate",
+            "Comments": "Substantial market opportunity but limited by intense competition and regulatory challenges."
+        },
+        "ThesisFitScore": {
+            "Score": "Moderate",
+            "Comments": "Good alignment in industry and stage, but funding ask and competitive landscape pose challenges."
+        }
+    },
+    "FinalInvestmentMatchAnalysis": {
+        "FinalThesisMatchScore": "Moderate",
+        "InvestorType": "Emerging investor with focus on AI-driven healthtech solutions.",
+        "InvestmentStage": "Pre-seed, aligning with investor's early-stage preference.",
+        "FundingAsk": "Mismatch with investor's check size preference.",
+        "Technology": "Strong AI capability, aligning well with investor's tech interests.",
+        "Geography": "Potential for market expansion in North America, aligning with investor's geographic interest.",
+        "MarketSize": "Significant opportunity with a $10 billion TAM, but competitive landscape is challenging.",
+        "CompetitiveLandscape": "Intense competition with established players, requiring strategic differentiation.",
+        "RegulatoryControls": "Significant regulatory barriers in healthcare AI, necessitating a robust compliance strategy."
+    }
+}
+```
+2025-04-01 15:10:16,728 - __main__ - INFO - Raw output length: 4131 characters
+2025-04-01 15:10:16,729 - __main__ - INFO - First 500 characters: ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, specifically mental health with AI-driven solutions.",
+            "Investor": "Healthtech, AI/ML, and Fintech.",
+            "Match": "Strong match as both focus on AI in healthcare, aligning with investor's interest."
+        },
+        "Geography": {
+            "Pitch": "North America (implied by US economic impact).",
+            "Investor": "Open to North America, Asia, Europe, and South America.",
+  
+2025-04-01 15:10:16,732 - __main__ - INFO - Successfully parsed JSON
+2025-04-01 15:10:19,087 - __main__ - INFO - Successfully saved thesis settings for pitch ID 307
+2025-04-01 15:10:19,090 - __main__ - INFO - Investor Thesis Matching completed successfully
+2025-04-01 15:49:32,521 - __main__ - INFO - Successfully checked/added ThesisSettingsAgent column
+2025-04-01 15:49:35,331 - __main__ - INFO - Starting investor thesis matching for pitch ID: 307
+2025-04-01 15:49:37,729 - __main__ - INFO - Retrieved data details:
+2025-04-01 15:49:37,730 - __main__ - INFO - - investorSettingsAgent: {'summary': "**Investor Profile: Viral**\n\n**Overview**\n\nViral is an emerging investor with 1-3 years of investment experience. His background is rooted in leading a team of talented individuals us...
+2025-04-01 15:49:37,737 - __main__ - INFO - - externalvalidationagent: {'pitch_deck_data': {'SAM': '$2.5 Billion', 'SOM': 'N/A', 'TAM': '$10 Billion', 'Industry': 'Healthcare', 'Burn Rate': 'N/A', 'Churn Rate': 'N/A', 'Funding Goal': '$2.5 million', 'Startup Name': 'Kana...
+2025-04-01 15:49:37,739 - __main__ - INFO - - finalpitchdeckagent: {'Market Pulse': {'rating': 'Moderate', 'assessment': "The market opportunity for Kana Health Inc. is significant, with a TAM of $10 billion and a SAM of $2.5 billion, indicating a substantial address...
+2025-04-01 15:49:37,741 - __main__ - INFO - - pitch_deck_data: 
+
+--- Page 1 ---
+WELLBEING REIMAGINED
+
+Al Co-pilot for mental
+health therapists
+
+Revolutionizing the clinical
+decision-making & evidence
+based patient outcomes!
+
+Kana H
+
+
+--- Page 2 ---
+Meet the team ...
+2025-04-01 15:49:38,733 - LiteLLM - INFO - 
+LiteLLM completion() model= gpt-4o; provider = openai
+2025-04-01 15:49:51,917 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-01 15:49:51,976 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-04-01 15:49:52,026 - __main__ - INFO - Raw crew output:
+2025-04-01 15:49:52,026 - __main__ - INFO - ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, AI-driven solutions for mental health",
+            "Investor": "Healthtech, AI/ML, Fintech",
+            "Match": "Strong alignment as both focus on AI in healthcare"
+        },
+        "Geography": {
+            "Pitch": "North America",
+            "Investor": "North America, Asia, Europe, South America",
+            "Match": "Aligned as North America is within investor's focus"
+        },
+        "Stage": {
+            "Pitch": "Pre-seed",
+            "Investor": "Pre-revenue, seed, pre-seed",
+            "Match": "Perfect match with investor's early-stage focus"
+        },
+        "Funding Ask": {
+            "Pitch": "$2.5 million",
+            "Investor": "$100,000 to $500,000",
+            "Match": "Mismatch as ask exceeds investor's range"
+        },
+        "Check Size": {
+            "Pitch": "Not specified",
+            "Investor": "$100,000 to $500,000",
+            "Match": "Potential alignment if within range"
+        },
+        "Exit Horizon": {
+            "Pitch": "Not specified",
+            "Investor": "5 years",
+            "Match": "Unclear due to lack of pitch detail"
+        },
+        "Technology": {
+            "Pitch": "AI-driven clinical decision support",
+            "Investor": "AI/ML",
+            "Match": "Strong alignment with AI/ML focus"
+        },
+        "Business Model": {
+            "Pitch": "B2B, License ARR",
+            "Investor": "B2B focus",
+            "Match": "Aligned with investor's B2B preference"
+        },
+        "Competitors": {
+            "Pitch": "Eleos, Upheal, Betterhelp, Lyra",
+            "Investor": "Competitive landscape awareness",
+            "Match": "Competitive positioning needs further clarity"
+        }
+    },
+    "InvestmentSummary": {
+        "SignalStrength": {
+            "Score": "70",
+            "Comments": "Clear problem statement with credible market validation but lacks financial disclosures.",
+            "Weight": "15%",
+            "WeightedScore": "10.5"
+        },
+        "MarketPulse": {
+            "Score": "65",
+            "Comments": "Significant market opportunity but intense competition and regulatory hurdles.",
+            "Weight": "40%",
+            "WeightedScore": "26"
+        },
+        "InnovationIndex": {
+            "Score": "85",
+            "Comments": "High technological readiness and strong team credentials.",
+            "Weight": "35%",
+            "WeightedScore": "29.75"
+        },
+        "FinancialViability": {
+            "Score": "60",
+            "Comments": "Funding ask exceeds investor range; unclear path to profitability.",
+            "Weight": "10%",
+            "WeightedScore": "6"
+        },
+        "ThesisFitScore": {
+            "Score": "72.25",
+            "Comments": "Calculated as (70×0.15) + (65×0.40) + (85×0.35) + (60×0.10) = 72.25%",
+            "CalculationBreakdown": "(70×0.15) + (65×0.40) + (85×0.35) + (60×0.10)"
+        }
+    },
+    "FinalInvestmentMatchAnalysis": {
+        "FinalThesisMatchScore": "Thesis Fit Score: 72.25% - Moderate potential with strong innovation but funding misalignment",
+        "ScoreBreakdown": {
+            "ProblemStatement": "70 (Weight: 15%)",
+            "MarketFit": "65 (Weight: 25%)",
+            "Traction": "65 (Weight: 15%)",
+            "TechMaturity": "85 (Weight: 20%)",
+            "TeamStrength": "85 (Weight: 15%)",
+            "FinancialViability": "60 (Weight: 10%)",
+            "Formula": "(70×0.15) + (65×0.25) + (65×0.15) + (85×0.20) + (85×0.15) + (60×0.10)"
+        },
+        "InvestorType": "Emerging investor with AI/ML and Healthtech focus",
+        "InvestmentStage": "Pre-seed readiness with strong innovation",
+        "FundingAsk": "Mismatch due to higher funding ask",
+        "Technology": "Strong AI-driven technological capability",
+        "Geography": "Aligned with North American focus",
+        "MarketSize": "Significant TAM but competitive challenges",
+        "CompetitiveLandscape": "Intense competition with need for differentiation",
+        "RegulatoryControls": "Significant regulatory barriers requiring robust compliance"
+    }
+}
+```
+2025-04-01 15:49:52,039 - __main__ - INFO - Raw output length: 4187 characters
+2025-04-01 15:49:52,039 - __main__ - INFO - First 500 characters: ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, AI-driven solutions for mental health",
+            "Investor": "Healthtech, AI/ML, Fintech",
+            "Match": "Strong alignment as both focus on AI in healthcare"
+        },
+        "Geography": {
+            "Pitch": "North America",
+            "Investor": "North America, Asia, Europe, South America",
+            "Match": "Aligned as North America is within investor's focus"
+        },
+        "Stage
+2025-04-01 15:49:52,042 - __main__ - INFO - Successfully parsed JSON
+2025-04-01 15:50:07,307 - __main__ - INFO - Successfully saved thesis settings for pitch ID 307
+2025-04-01 15:50:07,310 - __main__ - INFO - Investor Thesis Matching completed successfully
+2025-04-01 15:55:26,685 - __main__ - INFO - Successfully checked/added ThesisSettingsAgent column
+2025-04-01 15:55:36,524 - __main__ - INFO - Starting investor thesis matching for pitch ID: 307
+2025-04-01 15:55:38,986 - __main__ - INFO - Retrieved data details:
+2025-04-01 15:55:38,986 - __main__ - INFO - - investorSettingsAgent: {'summary': "**Investor Profile: Viral**\n\n**Overview**\n\nViral is an emerging investor with 1-3 years of investment experience. His background is rooted in leading a team of talented individuals us...
+2025-04-01 15:55:38,988 - __main__ - INFO - - externalvalidationagent: {'pitch_deck_data': {'SAM': '$2.5 Billion', 'SOM': 'N/A', 'TAM': '$10 Billion', 'Industry': 'Healthcare', 'Burn Rate': 'N/A', 'Churn Rate': 'N/A', 'Funding Goal': '$2.5 million', 'Startup Name': 'Kana...
+2025-04-01 15:55:38,989 - __main__ - INFO - - finalpitchdeckagent: {'Market Pulse': {'rating': 'Moderate', 'assessment': "The market opportunity for Kana Health Inc. is significant, with a TAM of $10 billion and a SAM of $2.5 billion, indicating a substantial address...
+2025-04-01 15:55:38,990 - __main__ - INFO - - pitch_deck_data: 
+
+--- Page 1 ---
+WELLBEING REIMAGINED
+
+Al Co-pilot for mental
+health therapists
+
+Revolutionizing the clinical
+decision-making & evidence
+based patient outcomes!
+
+Kana H
+
+
+--- Page 2 ---
+Meet the team ...
+2025-04-01 15:55:39,984 - LiteLLM - INFO - 
+LiteLLM completion() model= gpt-4o; provider = openai
+2025-04-01 15:55:54,196 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-01 15:55:54,258 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-04-01 15:55:54,304 - __main__ - INFO - Raw crew output:
+2025-04-01 15:55:54,305 - __main__ - INFO - ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, AI-driven mental health solutions",
+            "Investor": "Healthtech, AI/ML, and Fintech",
+            "Match": "Strong alignment as both focus on AI in healthcare, addressing mental health with innovative solutions."
+        },
+        "Geography": {
+            "Pitch": "North America",
+            "Investor": "North America, Asia, Europe, South America",
+            "Match": "Aligned as the startup operates in North America, within the investor's geographic preference."
+        },
+        "Stage": {
+            "Pitch": "Pre-seed",
+            "Investor": "Pre-revenue, seed, pre-seed",
+            "Match": "Perfect match as the startup is at the pre-seed stage, aligning with the investor's preference."
+        },
+        "Funding Ask": {
+            "Pitch": "$2.5 million",
+            "Investor": "$100,000 to $500,000",
+            "Match": "Mismatch as the funding ask exceeds the investor's typical range."
+        },
+        "Check Size": {
+            "Pitch": "Expected investment size not specified",
+            "Investor": "$100,000 to $500,000",
+            "Match": "Potential mismatch due to unspecified expected investment size."
+        },
+        "Exit Horizon": {
+            "Pitch": "Not specified",
+            "Investor": "5 years",
+            "Match": "Unclear alignment due to lack of specified exit timeline."
+        },
+        "Technology": {
+            "Pitch": "AI-driven clinical decision support",
+            "Investor": "AI/ML technologies",
+            "Match": "Strong alignment as both focus on AI/ML technologies."
+        },
+        "Business Model": {
+            "Pitch": "B2B with License ARR model",
+            "Investor": "Preference for sustainable revenue models",
+            "Match": "Aligned as the License ARR model offers predictable revenue, fitting investor preferences."
+        },
+        "Competitors": {
+            "Pitch": "Eleos, Upheal, Betterhelp, Lyra",
+            "Investor": "Competitive landscape awareness",
+            "Match": "Aligned as the startup acknowledges key competitors, fitting the investor's competitive landscape view."
+        }
+    },
+    "InvestmentSummary": {
+        "SignalStrength": {
+            "Score": "70",
+            "Comments": "The problem statement is clear, focusing on AI in mental health. Credibility is moderate due to limited financial disclosures.",
+            "Weight": "15%",
+            "WeightedScore": "10.5"
+        },
+        "MarketPulse": {
+            "Score": "65",
+            "Comments": "Significant market opportunity with a $10B TAM. Moderate traction with LOIs but lacks detailed financial metrics.",
+            "Weight": "40%",
+            "WeightedScore": "26"
+        },
+        "InnovationIndex": {
+            "Score": "85",
+            "Comments": "High innovation with AI-driven solutions and a strong team. Aligns with industry trends and investor interests.",
+            "Weight": "35%",
+            "WeightedScore": "29.75"
+        },
+        "FinancialViability": {
+            "Score": "50",
+            "Comments": "Financial model lacks clarity on funding alignment and exit strategy. Needs more detailed projections.",
+            "Weight": "10%",
+            "WeightedScore": "5"
+        },
+        "ThesisFitScore": {
+            "Score": "71.25",
+            "Comments": "The thesis fit is calculated by combining weighted scores from all categories, showing a moderate fit overall.",
+            "CalculationBreakdown": "(70×0.15) + (65×0.40) + (85×0.35) + (50×0.10) = 71.25%"
+        }
+    },
+    "FinalInvestmentMatchAnalysis": {
+        "FinalThesisMatchScore": "Thesis Fit Score: 71.25% - Moderate alignment with investor's criteria.",
+        "ScoreBreakdown": {
+            "ProblemStatement": "70 (Weight: 15%)",
+            "MarketFit": "65 (Weight: 25%)",
+            "Traction": "65 (Weight: 15%)",
+            "TechMaturity": "85 (Weight: 20%)",
+            "TeamStrength": "85 (Weight: 15%)",
+            "FinancialViability": "50 (Weight: 10%)",
+            "Formula": "(70×0.15) + (65×0.25) + (65×0.15) + (85×0.20) + (85×0.15) + (50×0.10)"
+        },
+        "InvestorType": "Emerging investor with focus on AI-driven Healthtech solutions.",
+        "InvestmentStage": "Pre-seed, aligning with early-stage investment preference.",
+        "FundingAsk": "Mismatch due to higher funding ask than investor's range.",
+        "Technology": "Strong AI focus, aligning with investor's tech preferences.",
+        "Geography": "North America, aligning with investor's geographic interest.",
+        "MarketSize": "Significant TAM of $10B, indicating growth potential.",
+        "CompetitiveLandscape": "Acknowledged competitors, aligning with investor's landscape view.",
+        "RegulatoryControls": "Significant regulatory barriers in healthcare AI, requiring robust compliance strategy."
+    }
+}
+```
+2025-04-01 15:55:54,317 - __main__ - INFO - Raw output length: 4963 characters
+2025-04-01 15:55:54,317 - __main__ - INFO - First 500 characters: ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, AI-driven mental health solutions",
+            "Investor": "Healthtech, AI/ML, and Fintech",
+            "Match": "Strong alignment as both focus on AI in healthcare, addressing mental health with innovative solutions."
+        },
+        "Geography": {
+            "Pitch": "North America",
+            "Investor": "North America, Asia, Europe, South America",
+            "Match": "Aligned as the startup op
+2025-04-01 15:55:54,320 - __main__ - INFO - Successfully parsed JSON
+2025-04-01 15:55:56,790 - __main__ - INFO - Successfully saved thesis settings for pitch ID 307
+2025-04-01 15:55:56,793 - __main__ - INFO - Investor Thesis Matching completed successfully
+2025-04-01 15:59:20,561 - __main__ - INFO - Successfully checked/added ThesisSettingsAgent column
+2025-04-01 15:59:25,954 - __main__ - INFO - Starting investor thesis matching for pitch ID: 307
+2025-04-01 15:59:28,409 - __main__ - INFO - Retrieved data details:
+2025-04-01 15:59:28,411 - __main__ - INFO - - investorSettingsAgent: {'summary': "**Investor Profile: Viral**\n\n**Overview**\n\nViral is an emerging investor with 1-3 years of investment experience. His background is rooted in leading a team of talented individuals us...
+2025-04-01 15:59:28,414 - __main__ - INFO - - externalvalidationagent: {'pitch_deck_data': {'SAM': '$2.5 Billion', 'SOM': 'N/A', 'TAM': '$10 Billion', 'Industry': 'Healthcare', 'Burn Rate': 'N/A', 'Churn Rate': 'N/A', 'Funding Goal': '$2.5 million', 'Startup Name': 'Kana...
+2025-04-01 15:59:28,416 - __main__ - INFO - - finalpitchdeckagent: {'Market Pulse': {'rating': 'Moderate', 'assessment': "The market opportunity for Kana Health Inc. is significant, with a TAM of $10 billion and a SAM of $2.5 billion, indicating a substantial address...
+2025-04-01 15:59:28,419 - __main__ - INFO - - pitch_deck_data: 
+
+--- Page 1 ---
+WELLBEING REIMAGINED
+
+Al Co-pilot for mental
+health therapists
+
+Revolutionizing the clinical
+decision-making & evidence
+based patient outcomes!
+
+Kana H
+
+
+--- Page 2 ---
+Meet the team ...
+2025-04-01 15:59:29,343 - LiteLLM - INFO - 
+LiteLLM completion() model= gpt-4o; provider = openai
+2025-04-01 15:59:46,310 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-01 15:59:46,340 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-04-01 15:59:46,397 - __main__ - INFO - Raw crew output:
+2025-04-01 15:59:46,397 - __main__ - INFO - ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, specifically AI-driven mental health solutions",
+            "Investor": "Healthtech, AI/ML, and Fintech",
+            "Match": "Strong alignment as both focus on AI in healthcare, matching investor's interest in Healthtech and AI/ML."
+        },
+        "Geography": {
+            "Pitch": "North America",
+            "Investor": "Open to North America, Asia, Europe, and South America",
+            "Match": "Aligned as the startup operates within the investor's geographic preference."
+        },
+        "Stage": {
+            "Pitch": "Pre-seed",
+            "Investor": "Pre-revenue, seed, and pre-seed stages",
+            "Match": "Perfect match as the startup is at the pre-seed stage, aligning with investor's preference."
+        },
+        "Funding Ask": {
+            "Pitch": "$2.5 million",
+            "Investor": "$100,000 to $500,000",
+            "Match": "Mismatch as the funding ask exceeds the investor's typical check size."
+        },
+        "Check Size": {
+            "Pitch": "Not specified",
+            "Investor": "$100,000 to $500,000",
+            "Match": "Not assessable due to lack of specific check size in pitch."
+        },
+        "Exit Horizon": {
+            "Pitch": "Not specified",
+            "Investor": "5 years",
+            "Match": "Not assessable due to lack of exit timeline in pitch."
+        },
+        "Technology": {
+            "Pitch": "AI-driven clinical decision support",
+            "Investor": "AI/ML",
+            "Match": "Strong alignment as both focus on AI technology."
+        },
+        "Business Model": {
+            "Pitch": "B2B with License ARR",
+            "Investor": "Open to B2B models",
+            "Match": "Aligned as the investor is familiar with B2B and recurring revenue models."
+        },
+        "Competitors": {
+            "Pitch": "Eleos, Upheal, Betterhelp, Lyra",
+            "Investor": "Competitive landscape awareness",
+            "Match": "Aligned as the investor is aware of the competitive landscape in AI healthcare."
+        }
+    },
+    "InvestmentSummary": {
+        "SignalStrength": {
+            "Score": "65",
+            "Comments": "The problem statement is clear but lacks financial transparency. Credibility is moderate due to limited financial metrics and market penetration strategy."
+        },
+        "MarketPulse": {
+            "Score": "70",
+            "Comments": "Significant market opportunity with a $10 billion TAM. However, intense competition and lack of SOM details limit full assessment."
+        },
+        "InnovationIndex": {
+            "Score": "85",
+            "Comments": "High technological readiness with AI focus. Strong team with industry expertise supports innovation and differentiation."
+        },
+        "FinancialViability": {
+            "Score": "60",
+            "Comments": "Funding ask exceeds investor range. Business model promising, but financial projections and path to profitability need clarity."
+        },
+        "ThesisFitScore": {
+            "Score": "71.25%",
+            "Comments": "Calculated as (65×0.15) + (70×0.25) + (70×0.15) + (85×0.20) + (85×0.15) + (60×0.10) = 71.25%. Strong innovation but financial and market details need enhancement."
+        }
+    },
+    "FinalInvestmentMatchAnalysis": {
+        "FinalThesisMatchScore": "Thesis Fit Score: 71.25% - Moderate potential with strong innovation but requires financial clarity.",
+        "ScoreBreakdown": {
+            "ProblemStatement": "Score out of 100 (Weight: 15%)",
+            "MarketFit": "Score out of 100 (Weight: 25%)",
+            "Traction": "Score out of 100 (Weight: 15%)",
+            "TechMaturity": "Score out of 100 (Weight: 20%)",
+            "TeamStrength": "Score out of 100 (Weight: 15%)",
+            "FinancialViability": "Score out of 100 (Weight: 10%)",
+            "Formula": "Show exact calculation formula"
+        },
+        "InvestorType": "Emerging investor with AI and Healthtech focus",
+        "InvestmentStage": "Pre-seed stage with potential for growth",
+        "FundingAsk": "Exceeds typical investor range, needs adjustment",
+        "Technology": "Strong AI-driven approach with industry relevance",
+        "Geography": "Aligned with investor's geographic preferences",
+        "MarketSize": "Substantial TAM but needs SOM clarity",
+        "CompetitiveLandscape": "Competitive market with established players",
+        "RegulatoryControls": "Significant regulatory barriers in healthcare AI"
+    }
+}
+```
+2025-04-01 15:59:46,409 - __main__ - INFO - Raw output length: 4570 characters
+2025-04-01 15:59:46,409 - __main__ - INFO - First 500 characters: ```json
+{
+    "ThesisMatching": {
+        "Industry": {
+            "Pitch": "Healthcare, specifically AI-driven mental health solutions",
+            "Investor": "Healthtech, AI/ML, and Fintech",
+            "Match": "Strong alignment as both focus on AI in healthcare, matching investor's interest in Healthtech and AI/ML."
+        },
+        "Geography": {
+            "Pitch": "North America",
+            "Investor": "Open to North America, Asia, Europe, and South America",
+            "Match":
+2025-04-01 15:59:46,413 - __main__ - INFO - Successfully parsed JSON
+2025-04-01 15:59:48,819 - __main__ - INFO - Successfully saved thesis settings for pitch ID 307
+2025-04-01 15:59:48,822 - __main__ - INFO - Investor Thesis Matching completed successfully
