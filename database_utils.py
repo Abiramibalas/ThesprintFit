@@ -23,6 +23,18 @@ from contextlib import contextmanager
 import requests.adapters
 from urllib3.util.retry import Retry
 from mistralai.client import MistralClient
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+CONFIG = {
+    'dbname': os.getenv('DB_NAME', 'abi_sprintfit'),
+    'user': os.getenv('DB_USER', 'postgres'),
+    'password': os.getenv('DB_PASSWORD'),
+    'host': os.getenv('DB_HOST', 'localhost'),
+    'port': os.getenv('DB_PORT', '5432')
+}
 
 
 logger = logging.getLogger(__name__)
@@ -1436,18 +1448,27 @@ def fix_database_schema():
                         id SERIAL PRIMARY KEY,
                         investor_data JSONB NOT NULL,
                         s3_url TEXT NOT NULL,
-                        startup_name TEXT DEFAULT 'Unknown Startup',
-                        comparison_result JSONB,
+                        startup_name TEXT NOT NULL DEFAULT 'Unknown Startup',
+                        thesis_fit_score INTEGER,
+                        investor_id INTEGER NOT NULL DEFAULT 0,
                         executive_summary JSONB,
                         detailed_analysis JSONB,
+                        signal_strength JSONB,
+                        innovation_index JSONB,
+                        market_pulse JSONB,
+                        thesis_fit JSONB,
+                        strengths_and_weaknesses JSONB,
+                        recommendation TEXT,
+                        creation_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                        
+                        -- Legacy fields for backward compatibility
+                        comparison_result JSONB,
                         market_fit_score JSONB,
                         traction_score JSONB,
                         tech_maturity_score JSONB,
                         team_strength_score JSONB,
                         financial_viability_score JSONB,
-                        thesis_fit_score INTEGER,
-                        investor_id INTEGER NOT NULL DEFAULT 0,
-                        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+                        raw_comparison TEXT
                     );
                 """)
                 
